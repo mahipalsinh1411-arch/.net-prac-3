@@ -1,0 +1,7 @@
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\bin\Debug\Practical 3.exe.config
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\bin\Debug\Practical 3.exe
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\bin\Debug\Practical 3.pdb
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\obj\Debug\Practical 3.csproj.AssemblyReference.cache
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\obj\Debug\Practical 3.csproj.CoreCompileInputs.cache
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\obj\Debug\Practical 3.exe
+C:\Users\Mahipalsinh jadeja\OneDrive\Desktop\Practical 3\Practical 3\obj\Debug\Practical 3.pdb

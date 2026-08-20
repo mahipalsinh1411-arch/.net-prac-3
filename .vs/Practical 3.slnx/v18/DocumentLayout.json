@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mahipalsinh jadeja\\OneDrive\\Desktop\\Practical 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28FADB20-06F5-4617-9149-11BA3A1D3FBA}|Practical 3\\Practical 3.csproj|c:\\users\\mahipalsinh jadeja\\onedrive\\desktop\\practical 3\\practical 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FADB20-06F5-4617-9149-11BA3A1D3FBA}|Practical 3\\Practical 3.csproj|solutionrelative:practical 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mahipalsinh jadeja\\OneDrive\\Desktop\\Practical 3\\Practical 3\\Program.cs",
+              "RelativeDocumentMoniker": "Practical 3\\Program.cs",
+              "ToolTip": "C:\\Users\\Mahipalsinh jadeja\\OneDrive\\Desktop\\Practical 3\\Practical 3\\Program.cs",
+              "RelativeToolTip": "Practical 3\\Program.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T13:22:17.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
